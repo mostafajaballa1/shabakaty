@@ -15,7 +15,7 @@
 | الإصدار | 1.3 (versionCode 4) |
 | التحميل المباشر | https://github.com/mostafajaballa1/shabakaty/releases/latest/download/Shabakaty.apk |
 | ملف الإصدارات | [`update.json`](update.json) |
-| الكود المصدري | [`shabakaty-src-1.3.tar.gz`](shabakaty-src-1.3.tar.gz) |
+| الكود المصدري | [`shabakaty-src-1.3.tar.gz`](https://github.com/mostafajaballa1/shabakaty/releases/download/v1.3/shabakaty-src-1.3.tar.gz) |
 
 ## التركيب
 
