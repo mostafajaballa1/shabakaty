@@ -1,1 +1,7 @@
-{"versionCode": 7, "versionName": "1.6", "apkUrl": "https://github.com/mostafajaballa1/shabakaty/releases/latest/download/Shabakaty.apk", "notes": "جديد: احجب جهاز لمدة (ساعة / 3 / 8 / لحد 7 الصبح) والتطبيق يفك الحجب لوحده، أو لحد ما تفك. وكارت استهلاك الشبكة لو الراوتر بيوفّره. والتحديث بينزل لوحده في الخلفية ويتبقى ضغطة تثبيت.", "sha256": "71ca83087bf00720ebd988f219fdab380dd1cc96c2a356042c09537544e6d8d8"}
+{
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/mostafajaballa1/shabakaty/releases/latest/download/Shabakaty.apk",
+  "notes": "1.7: خيارات مدة الحجب بقت ظاهرة كلها في النافذة (حجب عادي لحد ما تفك، ساعة، 3 ساعات، 8 ساعات، لحد 7 الصبح).",
+  "sha256": "8bed5c42d6769c80a2f09b47482fdf5f357d009bf0a6200f336ba1efad8712da"
+}
