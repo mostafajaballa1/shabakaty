@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://github.com/mostafajaballa1/shabakaty/releases/latest/download/Shabakaty.apk",
-  "notes": "1.7: خيارات مدة الحجب بقت ظاهرة كلها في النافذة (حجب عادي لحد ما تفك، ساعة، 3 ساعات، 8 ساعات، لحد 7 الصبح).",
-  "sha256": "8bed5c42d6769c80a2f09b47482fdf5f357d009bf0a6200f336ba1efad8712da"
+  "notes": "1.8: زوّد وقت الحجب لأي جهاز محجوب بمدة، واكتب المدة بالدقايق براحتك.",
+  "sha256": "1533d1501369b8c2c552ba95373c230dd98ad510cb6f804b6e56f48f41e56310"
 }
