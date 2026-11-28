@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
-  "apkUrl": "https://github.com/mostafajaballa1/shabakaty/releases/download/v1.18/1-Shabakaty.apk",
-  "sha256": "590f6f798a3f363f8bc69ed4053730f72ec5d1c16adcc19df34f88d48253ff9c",
-  "notes": "إصدار 1.18: تقوية الحظر من زرار الراوتر الرسمي (يتعرف على أشكال جدول مختلفة، يقبل التأكيد، يجرب http، يعيد المحاولة) ورسالة الخطأ فيها تشخيص."
+  "versionCode": 20,
+  "versionName": "1.19",
+  "apkUrl": "https://github.com/mostafajaballa1/shabakaty/releases/download/v1.19/1-Shabakaty.apk",
+  "sha256": "57f59df1fdda24f8568b126791bb950acfadebd051f8baf87e7a77eee100873c",
+  "notes": "إصدار 1.19: الحظر بينادي دالة صفحة الراوتر نفسها ويتأكد من قايمة الحظر بعد إعادة التحميل، مع الرجوع لزرار الصفحة لو احتاج."
 }
