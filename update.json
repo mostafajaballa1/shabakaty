@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.17",
-  "apkUrl": "https://github.com/mostafajaballa1/shabakaty/releases/download/v1.17/1-Shabakaty.apk",
-  "sha256": "4cb850574a72d0ee801313448829039b48d5a650c4972f09ea797ff2d592c623",
-  "notes": "إصدار 1.17: الحظر وفك الحظر بقوا بيستخدموا زرار الراوتر الرسمي نفسه (Add/Remove from Blacklist) من جوه التطبيق، مع تأكيد إن الحالة اتغيرت فعلاً قبل ما يقول تم. المؤقتات بتفك الحظر بنفس الطريقة."
+  "versionCode": 19,
+  "versionName": "1.18",
+  "apkUrl": "https://github.com/mostafajaballa1/shabakaty/releases/download/v1.18/1-Shabakaty.apk",
+  "sha256": "590f6f798a3f363f8bc69ed4053730f72ec5d1c16adcc19df34f88d48253ff9c",
+  "notes": "إصدار 1.18: تقوية الحظر من زرار الراوتر الرسمي (يتعرف على أشكال جدول مختلفة، يقبل التأكيد، يجرب http، يعيد المحاولة) ورسالة الخطأ فيها تشخيص."
 }
