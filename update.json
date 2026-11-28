@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
-  "apkUrl": "https://github.com/mostafajaballa1/shabakaty/releases/latest/download/Shabakaty.apk",
-  "sha256": "fb95c0d4554e9255daedda87a51d59854c5347bbe43ef7b8414d0a0c604b91b0",
-  "notes": "إصدار 1.16: الحجب رجع يشتغل زي 1.12 بالظبط، رسائل الخطأ بتقول المشكلة فين، التشخيص بيسجل دخول لوحده وبيلف على صفحات الراوتر كلها، وصفحة الأجهزة فيها زرار تحديث ومش بتعلّق تاني."
+  "versionCode": 18,
+  "versionName": "1.17",
+  "apkUrl": "https://github.com/mostafajaballa1/shabakaty/releases/download/v1.17/1-Shabakaty.apk",
+  "sha256": "4cb850574a72d0ee801313448829039b48d5a650c4972f09ea797ff2d592c623",
+  "notes": "إصدار 1.17: الحظر وفك الحظر بقوا بيستخدموا زرار الراوتر الرسمي نفسه (Add/Remove from Blacklist) من جوه التطبيق، مع تأكيد إن الحالة اتغيرت فعلاً قبل ما يقول تم. المؤقتات بتفك الحظر بنفس الطريقة."
 }
