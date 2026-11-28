@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
+  "versionCode": 14,
+  "versionName": "1.13",
   "apkUrl": "https://github.com/mostafajaballa1/shabakaty/releases/latest/download/Shabakaty.apk",
-  "sha256": "ad265378be54b0604d2fd65978b26cd17cfe7555dfdc01b351b8b11483459ed7",
-  "notes": "إصدار 1.12: الحجب بقى بيشغّل فلتر الواي فاي نفسه الأول (كان مقفول عند ناس كتير فالجهاز مابيتسجلش) وبيسجل الجهاز بنفس صيغة صفحة الراوتر بالظبط."
+  "sha256": "3599953db942eaab124be5f34a3585b501d064e99b81665b033d710780c90cd8",
+  "notes": "إصدار 1.13: صفحة التشخيص اتصلحت وبتحكي كل رد من الراوتر خطوة بخطوة، وصفحة الراوتر بقت بتسجل طلبات زرار الحظر وفيها زرار نسخ الطلبات."
 }
